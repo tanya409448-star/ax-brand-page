@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>컴백리 | 조선소 PI 15년, 현장에서 쓰는 AX 강의·컨설팅</title>
+<meta name="description" content="조선소 업무혁신(PI) 15년 경험으로 만드는 제조 현장·사내 AX 입문 강의와 AI 활용 컨설팅. 스마트폰 실습 중심, 유료 구독 없이도 가능합니다.">
+<meta property="og:title" content="컴백리 | 현장에서 쓰는 AX 강의·컨설팅">
+<meta property="og:description" content="조선소 PI 15년 + AI. 스마트폰으로 5분 만에 '되네?'를 경험하는 AX 강의.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f1b3d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f1b3d'/%3E%3Ctext x='50' y='66' font-size='52' font-weight='700' text-anchor='middle' fill='%23ff7a1a' font-family='sans-serif'%3EAX%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--navy:#0f1b3d;--navy2:#1b2d63;--org:#ff7a1a;--org2:#e5650a;--ink:#17203a;--mut:#5d6580;--bg:#f6f8fc;--line:#e1e6f0;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Pretendard,"Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.7;font-size:17px;word-break:keep-all}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.3px}
+.logo b{color:var(--org)}
+.btn{display:inline-block;background:var(--org);color:#fff;font-weight:700;border:0;border-radius:12px;padding:14px 26px;font-size:17px;text-decoration:none;cursor:pointer;font-family:inherit;transition:.15s}
+.btn:hover{background:var(--org2);transform:translateY(-1px)}
+.btn.sm{padding:9px 18px;font-size:15px;border-radius:10px}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.5)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.hero{background:radial-gradient(1200px 500px at 85% -10%,#2b4399 0,transparent 60%),var(--navy);color:#fff;padding:84px 0 92px}
+.eyebrow{display:inline-block;background:rgba(255,122,26,.18);color:#ffb37a;border-radius:99px;padding:5px 14px;font-size:14px;font-weight:700;margin-bottom:20px}
+.hero h1{font-size:clamp(30px,5.4vw,52px);line-height:1.25;margin:0 0 20px;letter-spacing:-1px}
+.hero h1 em{font-style:normal;color:var(--org)}
+.hero p.lead{font-size:clamp(17px,2.2vw,20px);color:#d3dbf5;max-width:660px;margin:0 0 32px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;gap:28px;flex-wrap:wrap;margin-top:46px;padding-top:28px;border-top:1px solid rgba(255,255,255,.15)}
+.proof div b{display:block;font-size:26px;color:#fff}
+.proof div span{font-size:14px;color:#aeb9e0}
+section{padding:80px 0}
+section.alt{background:var(--bg)}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.3;margin:0 0 12px;letter-spacing:-.8px}
+.sub{color:var(--mut);margin:0 0 40px;max-width:640px}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{margin:0 0 8px;font-size:20px;letter-spacing:-.4px}
+.card p{margin:0;color:var(--mut);font-size:16px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:var(--navy);color:#fff;font-weight:800;margin-bottom:14px}
+.prog .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--org2);background:#fff1e6;border-radius:6px;padding:2px 10px;margin-bottom:12px}
+.prog ul{margin:14px 0 0;padding-left:18px;color:var(--ink);font-size:15.5px}
+.prog li{margin:4px 0}
+.prog .for{margin-top:14px;font-size:14px;color:var(--mut);border-top:1px dashed var(--line);padding-top:12px}
+.timeline{border-left:3px solid var(--line);margin-left:8px;padding-left:26px}
+.timeline .it{position:relative;margin-bottom:26px}
+.timeline .it:before{content:"";position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--org);border:3px solid #fff;box-shadow:0 0 0 2px var(--org)}
+.timeline h3{margin:0;font-size:18px}.timeline p{margin:2px 0 0;color:var(--mut);font-size:16px}
+.quote{background:var(--navy);color:#fff;border-radius:20px;padding:34px;font-size:clamp(19px,2.6vw,24px);line-height:1.6;font-weight:600;letter-spacing:-.4px}
+.quote small{display:block;margin-top:14px;font-size:15px;font-weight:400;color:#b6c1e8}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--org);font-size:24px;line-height:1}
+details[open] summary:after{content:"\2212"}
+details p{margin:0 0 18px;color:var(--mut);font-size:16px}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:0 10px 40px rgba(15,27,61,.07)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.row{grid-template-columns:1fr}form{padding:22px}section{padding:60px 0}.hero{padding:56px 0 64px}}
+label{display:block;font-weight:700;font-size:15px;margin:16px 0 6px}
+label i{color:var(--org2);font-style:normal}
+label span.h{font-weight:400;color:var(--mut);font-size:13.5px;margin-left:6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--org);box-shadow:0 0 0 3px rgba(255,122,26,.18)}
+textarea{min-height:100px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14.5px;color:var(--mut);margin-top:22px}
+.chk input{width:20px;height:20px;margin-top:3px;flex:none}
+.privacy{font-size:13.5px;color:var(--mut);background:var(--bg);border-radius:10px;padding:12px 14px;margin-top:10px}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;overflow:hidden}
+.msg{margin-top:16px;padding:14px 16px;border-radius:10px;font-weight:600;display:none}
+.msg.ok{display:block;background:#e8f8ef;color:#0c6b3a}
+.msg.err{display:block;background:#fdecec;color:#a12121}
+footer{background:var(--navy);color:#aeb9e0;padding:40px 0;font-size:15px}
+footer a{color:#fff}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.float{position:fixed;right:16px;bottom:16px;z-index:30;display:none;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media(max-width:640px){.float{display:inline-block}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">컴백리 <b>AX</b></a>
+  <a class="btn sm" href="#contact">강의 문의</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <span class="eyebrow">조선소 PI 15년 + AI</span>
+  <h1>AI 교육, <em>현장에서 쓰이게</em><br>만들어 드립니다</h1>
+  <p class="lead">대형 조선소에서 15년간 업무혁신(PI)과 ERP·경영정보시스템을 담당했습니다. 그 경험으로, 교육 끝나고 일주일 뒤에도 쓰는 AX 강의와 컨설팅을 합니다.</p>
+  <div class="cta-row">
+    <a class="btn" href="#contact">강의·컨설팅 문의하기</a>
+    <a class="btn ghost" href="#programs">프로그램 보기</a>
+  </div>
+  <div class="proof">
+    <div><b>15년</b><span>조선소 PI·ERP·경영정보</span></div>
+    <div><b>10년</b><span>온라인 쇼핑몰·법인 운영</span></div>
+    <div><b>스마트폰</b><span>실습 중심, 설치 최소화</span></div>
+  </div>
+</div></header>
+
+<section id="why"><div class="wrap">
+  <h2>이런 고민, 있으셨죠?</h2>
+  <p class="sub">AI 교육을 해도 현장이 안 바뀌는 데는 이유가 있습니다.</p>
+  <div class="grid g3">
+    <div class="card"><div class="num">1</div><h3>교육은 들었는데 쓰질 않아요</h3><p>도구 설명만 듣고 끝나면 다음 날 업무에서는 아무것도 바뀌지 않습니다. 그래서 교육 안에서 "내 업무 하나"를 직접 해 봅니다.</p></div>
+    <div class="card"><div class="num">2</div><h3>유료 구독이 없는데 실습이 되나요?</h3><p>교육생 대부분은 유료 AI를 쓰지 않습니다. 무료로 쓸 수 있는 도구 기준으로 실습을 설계합니다.</p></div>
+    <div class="card"><div class="num">3</div><h3>현장 용어를 몰라요</h3><p>납기, 설계 변경, 영업과 생산의 충돌 같은 제조 현장의 문제를 알고 있어서 예시가 현장에 바로 맞습니다.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="programs"><div class="wrap">
+  <h2>프로그램</h2>
+  <p class="sub">대상과 시간에 맞춰 조정합니다. 아래는 기본 구성입니다.</p>
+  <div class="grid g3 prog">
+    <div class="card"><span class="tag">제조·사내 교육</span><h3>제조 현장 AX 입문</h3>
+      <p>"내 폰으로 지금 되네?"를 5분 만에 경험하는 입문 과정입니다.</p>
+      <ul><li>스마트폰으로 AI 써 보기 (설치 최소화)</li><li>현장 업무에 바로 물어볼 질문 만들기</li><li>결과를 검증하고 개인정보를 지키는 기본 수칙</li></ul>
+      <div class="for">대상: 제조 현장 직원, 사무직, 관리자</div></div>
+    <div class="card"><span class="tag">컨설팅</span><h3>현장 업무혁신(PI) + AI 컨설팅</h3>
+      <p>조직의 반복 업무를 같이 살펴보고, AI와 작은 앱으로 바꿀 후보를 정리합니다.</p>
+      <ul><li>업무 흐름 진단과 개선 후보 선정</li><li>작은 앱·자동화 시제품 시연</li><li>현장이 실제로 쓰도록 입력 부담 줄이는 설계</li></ul>
+      <div class="for">대상: 제조·조선·플랜트 관련 팀, 혁신 담당 부서</div></div>
+    <div class="card"><span class="tag">직장인·소상공인</span><h3>AI 활용 실습</h3>
+      <p>문서, 보고서, 고객 응대 등 일상 업무에 AI를 붙이는 실습 과정입니다.</p>
+      <ul><li>업무 문서 초안과 정리 자동화</li><li>무료 도구 중심 실습, 바이브코딩 맛보기</li><li>쇼핑몰·소규모 사업 운영 사례 포함</li></ul>
+      <div class="for">대상: 직장인, 소상공인, 재도전을 준비하는 분</div></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>진행 방식</h2>
+  <p class="sub">문의부터 강의까지, 복잡하지 않게 갑니다.</p>
+  <div class="grid g3">
+    <div class="card"><div class="num">1</div><h3>문의 남기기</h3><p>아래 양식에 대상, 인원, 희망 일시만 적어 주셔도 됩니다.</p></div>
+    <div class="card"><div class="num">2</div><h3>짧은 상담</h3><p>교육 목적과 교육생 수준, 사용 가능한 도구를 함께 확인합니다.</p></div>
+    <div class="card"><div class="num">3</div><h3>제안과 진행</h3><p>맞춤 커리큘럼을 제안드리고, 합의 후 강의를 진행합니다.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="about"><div class="wrap">
+  <h2>왜 저인가요</h2>
+  <p class="sub">'경력 공백'이라 생각했던 시간이, 지금은 가장 큰 자산이 됐습니다.</p>
+  <div class="timeline">
+    <div class="it"><h3>대형 조선소 15년</h3><p>업무혁신(PI), SAP ERP, 경영정보시스템을 담당했습니다. 현장에서 시스템이 안 쓰이는 이유를 직접 겪었습니다.</p></div>
+    <div class="it"><h3>퇴사 후 10년</h3><p>온라인 쇼핑몰과 법인을 운영하며 사업의 입장에서 업무를 다시 배웠습니다.</p></div>
+    <div class="it"><h3>지금, AX</h3><p>PI와 AI가 만나 AX가 된다고 믿습니다. 현장의 문제를 AI와 작은 앱으로 바꾸는 실험을 매일 공유하며 강사·컨설턴트로 돌아왔습니다.</p></div>
+  </div>
+  <div class="quote" style="margin-top:40px">좋은 교육과 프로그램은, 만드는 사람이 하고 싶은 말이 아니라 쓰는 사람이 원하는 방식으로 만들어야 한다고 생각합니다.<small>현장에 올렸다가 3주 만에 아무도 안 쓰게 된 시스템에서 배운 점</small></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>자주 묻는 질문</h2>
+  <p class="sub">&nbsp;</p>
+  <details><summary>교육생이 ChatGPT나 클로드 유료 구독이 없어도 되나요?</summary><p>네, 됩니다. 무료로 쓸 수 있는 도구를 기준으로 실습을 구성합니다. 에이전트나 바이브코딩 같은 주제도 가능한 범위를 사전에 같이 정리해 드립니다.</p></details>
+  <details><summary>IT를 전혀 모르는 분들도 따라올 수 있나요?</summary><p>스마트폰만으로 시작하는 입문 과정이 기본입니다. 설치와 설정은 최소화하고, 직접 해 보는 시간을 가장 길게 잡습니다.</p></details>
+  <details><summary>회사 정보나 개인정보는 어떻게 다루나요?</summary><p>실습에서는 민감한 정보를 넣지 않는 방법과, AI 답변을 그대로 믿지 않고 확인하는 방법을 함께 안내합니다.</p></details>
+  <details><summary>시간과 형식은 어떻게 하나요?</summary><p>1~2시간 특강부터 반일 과정, 여러 회차 프로그램까지 협의해서 정합니다. 온라인과 현장 모두 문의해 주세요.</p></details>
+  <details><summary>강사료와 견적은 어떻게 되나요?</summary><p>대상, 시간, 준비 범위에 따라 달라 개별 협의로 안내드립니다. 예산이 정해져 있다면 문의 양식에 적어 주세요.</p></details>
+</div></section>
+
+<section class="alt" id="contact"><div class="wrap" style="max-width:760px">
+  <h2>강의·컨설팅 문의</h2>
+  <p class="sub">대상, 인원, 희망 일시만 적어 주셔도 됩니다. 확인 후 연락드리겠습니다.</p>
+
+  <form id="f" novalidate>
+    <div class="row">
+      <div><label for="org">기관·회사명 <i>*</i></label><input id="org" name="org" maxlength="100" autocomplete="organization" required></div>
+      <div><label for="contact_name">담당자 이름 <i>*</i></label><input id="contact_name" name="contact_name" maxlength="50" autocomplete="name" required></div>
+    </div>
+    <label for="contact">연락처 <i>*</i><span class="h">전화번호 또는 이메일</span></label>
+    <input id="contact" name="contact" maxlength="120" autocomplete="email" required>
+
+    <div class="row">
+      <div><label for="audience">교육 대상과 인원 <i>*</i></label><input id="audience" name="audience" maxlength="120" placeholder="예: 제조 현장 직원 30명" required></div>
+      <div><label for="schedule">희망 일시·시간</label><input id="schedule" name="schedule" maxlength="120" placeholder="예: 1월 중, 2시간"></div>
+    </div>
+
+    <div class="row">
+      <div><label for="purpose">교육 목적 <i>*</i></label>
+        <select id="purpose" name="purpose" required>
+          <option value="">선택해 주세요</option>
+          <option>AI 입문</option><option>업무 적용 실습</option><option>바이브코딩·에이전트</option><option>현장 업무혁신 컨설팅</option><option>기타·잘 모르겠음</option>
+        </select></div>
+      <div><label for="ai_subscription">교육생의 AI 유료 구독</label>
+        <select id="ai_subscription" name="ai_subscription">
+          <option value="">모름</option>
+          <option>대부분 없음</option><option>일부 있음</option><option>대부분 있음</option>
+        </select></div>
+    </div>
+
+    <label for="budget">예산 범위<span class="h">모르시면 비워 두셔도 됩니다</span></label>
+    <input id="budget" name="budget" maxlength="80" placeholder="예: 협의 가능">
+
+    <label for="message">추가로 알려주실 내용</label>
+    <textarea id="message" name="message" maxlength="1500" placeholder="현재 고민, 교육생 수준, 사용 중인 도구 등"></textarea>
+
+    <div class="hp" aria-hidden="true"><label>웹사이트<input id="website" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+    <div class="privacy"><b>개인정보 수집·이용 안내</b><br>목적: 강의·컨설팅 상담 / 항목: 기관명, 담당자 이름, 연락처, 문의 내용 / 보유: 상담 종료 후 1년 보관 후 파기. 동의를 거부할 수 있으나, 이 경우 양식으로는 문의가 어렵습니다.</div>
+    <label class="chk"><input type="checkbox" id="agree" required><span>개인정보 수집·이용에 동의합니다. <i>*</i></span></label>
+
+    <div style="margin-top:24px"><button class="btn" id="submit" type="submit" style="width:100%">문의 보내기</button></div>
+    <div class="msg" id="msg" role="status"></div>
+  </form>
+
+  <p style="text-align:center;color:var(--mut);font-size:15px;margin-top:22px">양식이 불편하시면 Threads <a href="https://www.threads.com/@tanya9999427" target="_blank" rel="noopener"><b>@tanya9999427</b></a> DM으로도 문의하실 수 있습니다.</p>
+</div></section>
+
+<footer><div class="wrap">
+  <div><b style="color:#fff">컴백리 AX</b><br>조선소 PI 15년 출신 AX 강사·컨설턴트</div>
+  <div>일상과 현장 이야기는 <a href="https://www.threads.com/@tanya9999427" target="_blank" rel="noopener">Threads @tanya9999427</a></div>
+</div></footer>
+
+<a class="btn float" href="#contact">강의 문의</a>
+
+<script>
+(function(){
+  var SB_URL="https://xptcjafrgxdnvbcxsmxx.supabase.co", SB_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhwdGNqYWZyZ3hkbnZiY3hzbXh4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODk5Mzk3MjMsImV4cCI6MjEwNTUxNTcyM30.HNQmIODNQMoEsvFK0yHNcnZ4aUeNVC0OrQ9WWGZeF0Q";
+  var f=document.getElementById('f'), msg=document.getElementById('msg'), btn=document.getElementById('submit');
+  var src=(new URLSearchParams(location.search)).get('s')||(document.referrer?new URL(document.referrer).hostname:'direct');
+  function show(t,c){msg.className='msg '+c;msg.textContent=t;}
+  f.addEventListener('submit',async function(e){
+    e.preventDefault(); msg.className='msg';
+    var g=function(id){return document.getElementById(id).value.trim();};
+    if(g('website')){show('접수되었습니다.','ok');return;}
+    if(!g('org')||!g('contact_name')||!g('contact')||!g('audience')||!g('purpose')){show('필수 항목(*)을 모두 입력해 주세요.','err');return;}
+    if(!document.getElementById('agree').checked){show('개인정보 수집·이용에 동의해 주세요.','err');return;}
+    btn.disabled=true; btn.textContent='보내는 중...';
+    var body={org:g('org'),contact_name:g('contact_name'),contact:g('contact'),audience:g('audience'),schedule:g('schedule')||null,purpose:g('purpose'),ai_subscription:g('ai_subscription')||null,budget:g('budget')||null,message:g('message')||null,source:src.slice(0,60)};
+    try{
+      var r=await fetch(SB_URL+'/rest/v1/lecture_inquiries',{method:'POST',headers:{'Content-Type':'application/json',apikey:SB_KEY,Authorization:'Bearer '+SB_KEY,Prefer:'return=minimal'},body:JSON.stringify(body)});
+      if(!r.ok) throw new Error(r.status);
+      f.reset(); show('문의가 접수되었습니다. 확인 후 남겨 주신 연락처로 연락드리겠습니다. 감사합니다.','ok');
+    }catch(err){
+      show('전송에 문제가 생겼습니다. 잠시 뒤 다시 시도하시거나 Threads @tanya9999427 DM으로 연락해 주세요.','err');
+    }finally{btn.disabled=false;btn.textContent='문의 보내기';}
+  });
+})();
+</script>
+</body></html>
